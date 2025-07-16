@@ -196,7 +196,7 @@ Whether it be text, code, or an image, centering can be a great touch for your p
 * Note that you can have this span multiple lines. As long as whatever you want to center is between `<div align="center">` and `</div>`.
 
 * **Making a Border Around an Image**
-There are multiple way to make a border around an image. The one used in 'Editing a Page' section used the following syntax:
+There are multiple way to make a border around an image. The one used in 'Editing a Page' section uses the following syntax:
 
 `<kbd> image </kbd>`
 

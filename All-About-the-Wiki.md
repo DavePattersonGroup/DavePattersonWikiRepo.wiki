@@ -25,28 +25,29 @@ To edit a page, click the 'Edit' button in the top right corner of the page you 
 ### 
 Upon clicking the edit button, you'll be presented with a text box. Anything that you enter here will be shown on the page, unless it has been "commented out."
 
+### ❶ Editing Page Name
 <kbd>
 <img width="666" height="406" alt="image" src="https://github.com/user-attachments/assets/31e8597a-88c8-4e50-bd26-8085ba8377e4" />
 </kbd>
 
-### ❶ Editing Page Name
 In this box, you can edit the page name
+*** 
 
+### ❷ Write and Preview Tabs
 <kbd>
 <img width="669" height="405" alt="image" src="https://github.com/user-attachments/assets/c199ac03-3113-4408-9de4-1c2a73310021" />
 </kbd>
 
-### ❷ Write and Preview Tabs
 The 'Write' tab lets you make changes to the page. The 'Preview' tab lets you see what the page currently looks like.
+***
 
+### ❸  Text Customization
 <kbd>
-
-
 <img width="666" height="390" alt="image" src="https://github.com/user-attachments/assets/250143d1-a86a-4479-836c-a7427057e124" />
 </kbd>
 
-### ❸  Text Customization
 These options let you customize your text. Starting from the left, the options are as follows:
+
 * Heading 1
 
   * Creates the largest heading size. In Markdown, the code looks like:
@@ -55,6 +56,7 @@ These options let you customize your text. Starting from the left, the options a
 `# Your heading 1 here`
 
 </div>
+
 * Heading 2
   * Creates the second largest heading size. In Markdown, the code looks like:
 <div align="center">
@@ -135,6 +137,53 @@ These options let you customize your text. Starting from the left, the options a
 
 * Help Button
   * Give you information on how to use headings, bolden, make a list, insert code, and other useful functions. This is a great tool to use if you are stuck because you don't know the syntax for something.
+***
 
+### ❹  Text Box
+<kbd>
+<img width="669" height="394" alt="image" src="https://github.com/user-attachments/assets/476fb96a-0428-42eb-a006-ee5632e0f056" />
+</kbd>
 
+This is where you will enter text for it to appear on the page. Here, you can copy and paste screenshots, enter links, make paragraphs, customize text layout.  
 
+This text box also supports html code.
+***
+
+### ❺ File Insertion
+<kbd>
+<img width="653" height="395" alt="image" src="https://github.com/user-attachments/assets/37172a5f-99ae-454c-9c3e-3a2cd2faa25c" />
+</kbd>
+
+This is where you can insert files to the page. Keep in mind that PDF files are not supported.
+***
+
+### ❻ Edit Message
+<kbd>
+<img width="658" height="403" alt="image" src="https://github.com/user-attachments/assets/cf8d0750-df5c-48de-bfa1-b0f14173a416" />
+</kbd>
+
+When saving a page, you can write an edit message in this box saying what you changed. This message is able to be viewed in the edit history.
+*** 
+
+### ❼ Save Page
+<kbd>
+<img width="624" height="398" alt="image" src="https://github.com/user-attachments/assets/59a908f1-057e-48e5-837f-690458681ebc" />
+</kbd>
+
+Saves the page and applies all changes made to it.
+***
+
+### ❽ Page History, New Page, and Delete Page
+<kbd>
+<img width="635" height="395" alt="image" src="https://github.com/user-attachments/assets/21be0eee-a935-49a0-b5bd-446367ac2bce" />
+</kbd>
+
+From the right to the left:
+* Page History
+  * Gives you a list of the different versions of the page. This allows you to compare how the page has been edited.
+
+* New Page
+  * Lets you create a new page. If you do this, you will lose current progress you have made on the page you are editing. For this reason, it's usually better to create a new page outside of editing mode.
+
+* Delete Page
+  * Lets you delete a page.

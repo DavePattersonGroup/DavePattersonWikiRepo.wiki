@@ -1,3 +1,12 @@
+# Adding people to the Wiki
+The repo should be publicly available for anyone to view. If you wish to have someone be added as an editor, you must invite them as a collaborator.
+
+To invite someone as a collaborator, follow these steps:
+* Navigate to and click on the 'Settings' tab.
+* Under 'Access,' click 'Collaborators.'
+* Click on 'Add people' and enter the username, full name, or email of whoever you want to invite
+* Once the invite is sent, the recipient will see the invite in their inbox on GitHub (in the top right corner next to their profile) or in their email inbox.
+
 # Editing the Wiki
 Editing the wiki can be as simple as clicking a button and entering some text. However, some processes may not be as intuitive. The following sections will show how to edit the wiki.
 

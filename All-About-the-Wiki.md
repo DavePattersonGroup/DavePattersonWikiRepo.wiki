@@ -57,13 +57,19 @@ These options let you customize your text. Starting from the left, the options a
 </div>
 * Heading 2
   * Creates the second largest heading size. In Markdown, the code looks like:
+<div align="center">
 
 `## Your heading 2 here`
 
+</div>
+
 * Heading 3
   * Creates the smallest heading size. In Markdown, the code looks like:
+<div align="center">
 
 `### Your heading 3 here`
+
+</div>
 
 * Insert Link
   * Lets you insert a link into the page
@@ -73,20 +79,32 @@ These options let you customize your text. Starting from the left, the options a
 
 * **Bold**
   * Boldens text. Text must be within the asterisks for it to be boldened. In Markdown, the syntax looks like: 
+<div align="center">
 
 `**Your boldened text here**`
 
+</div>
+
 * _Italicize_
   * Italicizes text. Text must be within the underscores for it to be italicized. In Markdown, the syntax looks like:
+<div align="center">
+
 `_Your italicized text here_`
+
+</div>
 
 * Adding Code to the Page
   * This option allows for you to add code to the page without it being functional. In other words, it lets you write code without the code running. In Markdown, the syntax looks like this: 
+<div align="center">
+
 ``` `Enter code snippet here` ```
 
 
+</div>
+
 * Bullet points
   * Creates bullet points. Bullet points can also have indented bullet points underneath them. You can use *, +, or -. In Markdown, the syntax looks like:
+<div align="left">
 
 `* Your first bullet point here (remember to add a space after the asterisk)`
 
@@ -94,18 +112,26 @@ These options let you customize your text. Starting from the left, the options a
 
 `    * Your other indented bullet point here (here, there are four spaces before the asterisk)`
 
+</div>
+
 * Numbered List
   * Adds `1.` to your line to begin a numbered list.
 
 * Blockquote
 > Adds a blockquote to your line. In Markdown, the syntax looks like:
+<div align="center">
 
 `> Your text`
 
+</div>
+
 * Horizontal Rule
   * Adds a horizontal line to your page. In Markdown, the syntax looks like: 
+<div align="center">
 
 `***`
+
+</div>
 
 * Help Button
   * Give you information on how to use headings, bolden, make a list, insert code, and other useful functions. This is a great tool to use if you are stuck because you don't know the syntax for something.

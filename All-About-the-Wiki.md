@@ -9,7 +9,6 @@ To create a new page, click the button that says 'New Page' in the top right cor
 <kbd>
 <img width="1371" height="472" alt="image" src="https://github.com/user-attachments/assets/b930ca9f-b44b-441d-85f0-e3e22b75d453" /> 
 </kbd>
-###
 
 Upon creating a page, you will automatically be able to edit it.
 

@@ -24,5 +24,91 @@ To edit a page, click the 'Edit' button in the top right corner of the page you 
 ### 
 ### 
 Upon clicking the edit button, you'll be presented with a text box. Anything that you enter here will be shown on the page, unless it has been "commented out."
-①
-### ❶
+
+<kbd>
+<img width="666" height="406" alt="image" src="https://github.com/user-attachments/assets/31e8597a-88c8-4e50-bd26-8085ba8377e4" />
+</kbd>
+
+### ❶ Editing Page Name
+In this box, you can edit the page name
+
+<kbd>
+<img width="669" height="405" alt="image" src="https://github.com/user-attachments/assets/c199ac03-3113-4408-9de4-1c2a73310021" />
+</kbd>
+
+### ❷ Write and Preview Tabs
+The 'Write' tab lets you make changes to the page. The 'Preview' tab lets you see what the page currently looks like.
+
+<kbd>
+
+
+<img width="666" height="390" alt="image" src="https://github.com/user-attachments/assets/250143d1-a86a-4479-836c-a7427057e124" />
+</kbd>
+
+### ❸  Text Customization
+These options let you customize your text. Starting from the left, the options are as follows:
+* Heading 1
+
+  * Creates the largest heading size. In Markdown, the code looks like:
+<div align="center">
+
+`# Your heading 1 here`
+
+</div>
+* Heading 2
+  * Creates the second largest heading size. In Markdown, the code looks like:
+
+`## Your heading 2 here`
+
+* Heading 3
+  * Creates the smallest heading size. In Markdown, the code looks like:
+
+`### Your heading 3 here`
+
+* Insert Link
+  * Lets you insert a link into the page
+
+* Insert Image
+  * Lets you insert an image
+
+* **Bold**
+  * Boldens text. Text must be within the asterisks for it to be boldened. In Markdown, the syntax looks like: 
+
+`**Your boldened text here**`
+
+* _Italicize_
+  * Italicizes text. Text must be within the underscores for it to be italicized. In Markdown, the syntax looks like:
+`_Your italicized text here_`
+
+* Adding Code to the Page
+  * This option allows for you to add code to the page without it being functional. In other words, it lets you write code without the code running. In Markdown, the syntax looks like this: 
+``` `Enter code snippet here` ```
+
+
+* Bullet points
+  * Creates bullet points. Bullet points can also have indented bullet points underneath them. You can use *, +, or -. In Markdown, the syntax looks like:
+
+`* Your first bullet point here (remember to add a space after the asterisk)`
+
+`  * Your indented bullet point here (add two spaces for each level of indentation BEFORE the asterisk. Here there are two)`
+
+`    * Your other indented bullet point here (here, there are four spaces before the asterisk)`
+
+* Numbered List
+  * Adds `1.` to your line to begin a numbered list.
+
+* Blockquote
+> Adds a blockquote to your line. In Markdown, the syntax looks like:
+
+`> Your text`
+
+* Horizontal Rule
+  * Adds a horizontal line to your page. In Markdown, the syntax looks like: 
+
+`***`
+
+* Help Button
+  * Give you information on how to use headings, bolden, make a list, insert code, and other useful functions. This is a great tool to use if you are stuck because you don't know the syntax for something.
+
+
+

@@ -186,4 +186,18 @@ From the right to the left:
 
 
 ## Useful HTML Code
-Markdown allows for html code to be embedded into the page. This provides flexibility in what we are able to do with out pages.
+Markdown allows for html code to be embedded into the page. This provides flexibility in what we are able to do with out pages. The following are some code snippets that I've found to be useful. Please add any (if you're able to) that you have also found! If you can't find what you're looking for in this section, a search online should be incredibly helpful.
+
+* **Centering**
+Whether it be text, code, or an image, centering can be a great touch for your page. The following format centers whatever it is you wish:
+
+`<div align="center"> whatever you want to center </div>`
+
+* Note that you can have this span multiple lines. As long as whatever you want to center is between `<div align="center">` and `</div>`.
+
+* **Making a Border Around an Image**
+There are multiple way to make a border around an image. The one used in 'Editing the Wiki' section used the following syntax:
+
+`<kbd> image </kbd>`
+
+* Note that you can have this span multiple lines. As long as whatever you want to center is between `<kbd>` and `</kbd>`.

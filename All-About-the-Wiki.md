@@ -183,3 +183,7 @@ From the right to the left:
 
 * Delete Page
   * Lets you delete a page.
+
+
+## Useful HTML Code
+Markdown allows for html code to be embedded into the page. This provides flexibility in what we are able to do with out pages.

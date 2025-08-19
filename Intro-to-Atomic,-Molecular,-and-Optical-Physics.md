@@ -45,3 +45,19 @@ Doppler cooling can be extended to three dimensions to produce a phenomenon know
 <img src="https://github.com/user-attachments/assets/18d1739e-41cd-4ff5-aec5-37c94b46147b" width=600>
 </div>
 
+## How it works in the Ion Trap
+
+For a free particle, we need two cooling lasers for each degree of freedom that the particle has - otherwise the particle wouldn't actually get cooled. For example, let us revisit our idealized one dimensional scenario; if we had only one laser, we would continuously impart a negative momentum on the particle, and eventually the particle would start to get accelerated in the negative x-direction. 
+
+However, in the ion trap itself, the particle is not free to move in all directions. As will be explained in the next section, the ions in the trap are confined by a harmonic potential. You can imagine this as a particle sitting at the bottom of a parabola. When an ion in the trap is hit by a laser, it is pushed against the "wall" that is the potential, and cannot leave the trap because it doesn't have enough energy to travel up the walls. Physically, the electric field pushes the particle in opposite direction of the laser, which keeps it in place. As a result of the trap "assisting" with keeping the particle in place, we can use one laser to cool an ion (in one direction) rather than two. This is the 422 nm blue-ish laser that you can see in the lab. In practice, this laser is split into two separate beams and directed at the ion from two different directions (radial and axial). These directions will be explained more later.
+
+<div align="center">
+<img width="600" src="https://github.com/user-attachments/assets/318432e9-8e3c-4f41-bf19-5e1215cbbded" />
+</div>
+
+It is also important to note that molecules don't always decay directly from an excited state back to the ground state. In some cases, there is another possible (but less probable) energy state in between the two. Our lab uses Strontium ions ($\text{Sr}^{88+}$), which have the 422 nm "s" to "p" transitions mentioned above. These transitions happen rapidly (the excited state lasts for a time on the order of milliseconds), and keep the atom cold. However, about every 1 in 12 transitions results in the ion decaying from the "p" state to the slightly lower energy "d" state, which is undesirable. The "d" state is meta-stable, which means that it can last for a few seconds. While the atom is in this state, it can no longer absorb the 422 nm photons, and will stop getting cooled. To fix this issue, there is a second, near-IR laser at 1092 nm, which pushes the Strontium atoms from the "d" state back to the "p" state. This keeps the ions "bouncing" between the "s" and "p" states, just like we want.
+
+<div align="center">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/25bef2f4-5345-4a93-8138-bb0d8da8ff4a" />
+</div>
+

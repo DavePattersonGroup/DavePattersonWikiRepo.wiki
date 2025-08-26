@@ -188,3 +188,226 @@ $\varphi(\vec{r})=\int \vec{E}\cdot d\vec{r}$
 
 </div>
 
+If we choose our path to be radially outward, the integral becomes:
+
+<div align="center">
+
+$\varphi(\vec{r})=\int_{\rho}^{d}\left( \frac{\sigma d}{\epsilon_{0}\rho'}\hat{\rho}' \right)\cdot \hat{\rho}'d\rho'=-\frac{\sigma d}{\epsilon_{0}}\int_{d}^{\rho} \frac{1}{\rho'}d\rho'=-\frac{\sigma d}{\epsilon_{0}}(\ln \rho-\ln d)=-\frac{\sigma d}{\epsilon_{0}}\ln\left( \frac{\rho}{d} \right)$
+
+</div>
+
+We can also write this as is done in the video (note that $\varphi$ is only a function of $\rho$):
+
+<div align="center">
+
+$\varphi(\rho)=-\frac{\sigma d}{2\epsilon_{0}}\ln\left( \frac{\rho^{2}}{d^{2}} \right)\implies \varphi(x,y)=-\frac{\sigma d}{2\epsilon_{0}}\ln\left( \frac{x^{2}+y^{2}}{d^{2}} \right)$
+
+</div>
+
+Now, we consider all of the rods together, with the origin placed at the center of the square. We will now align the y-axis with rods $A$ and $C$, while the x-axis is aligned with rods $B$ and $D$. If $a$ is the distance between the origin and the center of the rods, then the potential due to rod $A$ is:
+
+<div align="center">
+
+$\varphi_{A}=\frac{V_{0}}{4}\cos(\Omega t)\left[ \ln\left( \frac{x^{2}+(y-a)^{2}}{d^{2}} \right)+1 \right] =\frac{V_{0}}{4}\cos(\Omega t)\left[ \ln\left( \frac{x^{2}+(y-a)^{2}}{a^{2}} \right)+2\ln\left( \frac{a}{d} \right)+1 \right]$
+
+</div>
+
+Here, we have essentially renamed the quantity $\frac{\sigma d}{\epsilon_{0}}\equiv \frac{V_{0}}{2}$, and you should check that the dimensions are correct. We can similarly compute the potential for the other rods:
+
+<div align="center">
+
+$\varphi_{B}=-\frac{V_{0}}{4}\cos(\Omega t)\left[ \ln\left( \frac{(x-a)^{2}+y^{2}}{a^{2}} \right)+2\ln\left( \frac{a}{d} \right)+1 \right]$
+
+</div>
+
+<div align="center">
+
+$\varphi_{C}=\frac{V_{0}}{4}\cos(\Omega t)\left[ \ln\left( \frac{x^{2}+(y+a)^{2}}{a^{2}} \right)+2\ln\left( \frac{a}{d} \right)+1 \right]$
+
+</div>
+
+<div align="center">
+
+$\varphi_{D}=-\frac{V_{0}}{4}\cos(\Omega t)\left[ \ln\left( \frac{(x+a)^{2}+y^{2}}{a^{2}} \right)+2\ln\left( \frac{a}{d} \right)+1 \right]$
+
+</div>
+
+The sum of these potentials will be the total potential due to the quadrupole:
+
+<div align="center">
+
+$\small\varphi_{quad}=\frac{V_{0}}{4}\cos(\Omega t)\left[ \ln\left( \frac{x^{2}+(y-a)^{2}}{a^{2}} \right)+\ln\left( \frac{x^{2}+(y+a)^{2}}{a^{2}} \right)- \ln\left( \frac{(x-a)^{2}+y^{2}}{a^{2}} \right)-\ln\left( \frac{(x+a)^{2}+y^{2}}{a^{2}} \right)\right]$
+
+</div>
+
+To get a more workable expression, we will assume that the ion stays close to the origin, i.e. $\left| \frac{x}{a} \right|,\left| \frac{y}{a} \right|\ll 1$. We can now Taylor expand to second order:
+
+<div align="center">
+
+$\ln\left( \frac{x^{2}+(y-a)^{2}}{a^{2}} \right)=\ln \left( \frac{x^{2}}{a^{2}}+\frac{y^{2}-2ay+a^{2}}{a^{2}} \right)$
+
+</div>
+
+Let $\frac{x}{a}\equiv \alpha$ and $\frac{y}{a}\equiv \beta$, such that:
+
+<div align="center">
+
+$\ln\left( \frac{x^{2}+(y-a)^{2}}{a^{2}} \right)=\ln(\alpha^{2}+\beta^{2}-2\beta+1)$
+
+</div>
+
+If we then define $\gamma=\alpha^{2}+\beta^{2}-2\beta$, we have:
+
+<div align="center">
+
+$\ln(\gamma+1)\approx \gamma-\frac{\gamma^{2}}{2}+\frac{\gamma^{3}}{3}+\dots$
+
+</div>
+
+Since we are expanding to second order in $\alpha$ and $\beta$, we can discard higher order terms. In particular, $\gamma^{2}$ will result in terms that are higher than second order, except for $4\beta^{2}$. Thus,
+
+<div align="center">
+
+$\ln(\gamma+1)\approx \alpha^{2}+\beta^{2}-2\beta-2\beta^{2}=\alpha^{2}-\beta^{2}-2\beta$
+
+</div>
+
+We therefore have:
+
+<div align="center">
+
+$\ln\left( \frac{x^{2}+(y-a)^{2}}{a^{2}} \right)\approx\left( \frac{x}{a} \right)^{2}-\left( \frac{y}{a} \right)^{2}-2\left( \frac{y}{a} \right)$
+
+</div>
+
+Next, we can extrapolate the expansions for the other terms from the original one:
+
+<div align="center">
+
+$\ln\left( \frac{x^{2}+(y+a)^{2}}{a^{2}} \right)=\ln(\alpha^{2}+\beta^{2}+2\beta+1)\approx\left( \frac{x}{a} \right)^{2}-\left( \frac{y}{a} \right)^{2}+2\left( \frac{y}{a} \right)$
+
+</div>
+
+<div align="center">
+
+$- \ln\left( \frac{(x-a)^{2}+y^{2}}{a^{2}} \right)=-\ln(\alpha^{2}-2\alpha+\beta^{2}+1)\approx\left( \frac{x}{a} \right)^{2}-\left( \frac{y}{a} \right)^{2}+2\left( \frac{x}{a} \right)$
+
+</div>
+
+<div align="center">
+
+$-\ln\left( \frac{(x+a)^{2}+y^{2}}{a^{2}} \right)=-\ln(\alpha^{2}+2\alpha+\beta^{2}+1)\approx\left( \frac{x}{a} \right)^{2}-\left( \frac{y}{a} \right)^{2}-2\left( \frac{x}{a} \right)$
+
+</div>
+
+If we add all the terms together, we get:
+
+<div align="center">
+
+$\varphi_{quad}=\frac{V_{0}}{4}\cos(\Omega t)\left[ 4\left( \frac{x^{2}-y^{2}}{a^{2}} \right) \right] \implies \varphi_{quad}=V_{0}\cos(\Omega t)\left( \frac{x^{2}-y^{2}}{a^{2}} \right)$
+
+</div>
+
+I would refer to the video for a nice visualization of this potential, which could be referred to as some kind of "oscillating saddle".
+
+### The end caps
+
+If the two end caps are supplied with a constant potential $V_{c}$ and separated by a distance $L$, the potential between them can be approximated by:
+
+<div align="center">
+
+$\varphi_{z}=\frac{V_{c}\alpha}{L^{2}}\left[ z^{2}+\frac{1}{2}(x^{2}-y^{2}) \right]$
+
+</div>
+
+Where $\alpha$ is a dimensionless parameter. In the z-direction in particular, we would refer to this as a "harmonic potential", as the result of applying it will be simple harmonic motion.
+
+### The superposition
+
+The total potential generated by the trap is given by:
+
+<div align="center">
+
+$\varphi_{t}=\varphi_{quad}+\varphi_{z}=V_{0}\cos(\Omega t)\left( \frac{x^{2}-y^{2}}{a^{2}} \right)+\frac{V_{c}\alpha}{L^{2}}\left[ z^{2}+\frac{1}{2}(x^{2}-y^{2}) \right]$
+
+</div>
+
+We can find the equations of motion from the force acting on a charge in the trap:
+
+<div align="center">
+
+$\vec{F}=e\vec{E}=e(-\nabla \varphi_{t})\implies m\ddot{\vec{r}}+e\nabla \varphi_{t}=0$
+
+</div>
+
+The gradient of the potential is:
+
+<div align="center">
+
+$\nabla \varphi_{t}=\frac{ \partial \varphi_{t} }{ \partial x } \hat{x}+\frac{ \partial  \varphi_{t} }{ \partial y } \hat{y}+\frac{ \partial \varphi_{t} }{ \partial z } \hat{z}$
+
+</div>
+
+Where:
+
+<div align="center">
+
+$\frac{ \partial \varphi_{t} }{ \partial x } =2V_{0}\cos(\Omega t)\left( \frac{x}{a^{2}} \right)+\frac{V_{c}\alpha}{L^{2}}x$
+
+</div>
+
+<div align="center">
+
+$\frac{ \partial \varphi_{t} }{ \partial y } =-2V_{0}\cos(\Omega t)\left( \frac{y}{a^{2}} \right)-\frac{V_{c}\alpha}{L^{2}}y$
+
+</div>
+
+<div align="center">
+
+$\frac{ \partial \varphi_{t} }{ \partial z } =\frac{2V_{c}\alpha}{L^{2}}z$
+
+</div>
+
+The equations of motion are therefore:
+
+<div align="center">
+
+$m\ddot{x}+\left[\frac{4e\alpha V_{c}}{L^{2}}+ \frac{2eV_{0}\cos(\Omega t)}{a^{2}} \right] x=0$
+
+</div>
+
+<div align="center">
+
+$m\ddot{y}+\left[ -\frac{4e\alpha V_{c}}{L^{2}}-\frac{2eV_{0}\cos(\Omega t)}{a^{2}} \right]y=0$
+
+</div>
+
+<div align="center">
+
+$m\ddot{z}+\frac{8e\alpha V_{c}}{L^{2}}z=0$
+
+</div>
+
+These equations end up being more useful if write them in terms of dimensionless parameters. In particular, let us introduce the parameters $\zeta_{x}=-\zeta_{y}=\zeta_{z}=\frac{16e\alpha V_{c}}{mL^{2}\Omega^{2}}$ and $\xi_{x}=-\xi_{y}=-\frac{e V_{0}}{ma^{2}\Omega^{2}}$. If we make the appropriate substitutions, we are left with:
+
+<div align="center">
+
+$\ddot{x}+\frac{\Omega^{2}}{4}\left[ \zeta_{x}-2\xi_{x} \cos(\Omega t) \right] x=0$
+
+</div>
+
+<div align="center">
+
+$\ddot{y}+\frac{\Omega^{2}}{4}\left[ \zeta_{y}-2\xi_{y}\cos(\Omega t) \right] y=0$
+
+</div>
+
+<div align="center">
+
+$\ddot{z}+\frac{\zeta_{z}\Omega^{2}}{2}z=0$
+
+</div>
+
+The equations of motion for the x and y directions are known as the Mathieu equations, which I will not go into the details of solving. The important characteristic of these equations is that within a certain range of the parameters $\zeta$ and $\xi$, the trap will be stable and the ions will move in closed orbits in the x-y plane. In the z-direction, we have a simple harmonic oscillator with frequency $\omega_{z}=\Omega \sqrt{ \frac{\zeta_{z}}{2} }$, such that the total effect of the ion trap is to keep a particle within the trap for at least some period of time. It is important to note that the trap does not keep the particle fixed in place, but rather constrains it move it a small region of space.
+
+In general, you shouldn't worry about the specific values of the constants here, as it possible to define them differently. The important characteristic of these equations is that there are known parameters that we can control in the lab to ensure that the trap works as desired.

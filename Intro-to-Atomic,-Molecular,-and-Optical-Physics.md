@@ -411,3 +411,45 @@ $\ddot{z}+\frac{\zeta_{z}\Omega^{2}}{2}z=0$
 The equations of motion for the x and y directions are known as the Mathieu equations, which I will not go into the details of solving. The important characteristic of these equations is that within a certain range of the parameters $\zeta$ and $\xi$, the trap will be stable and the ions will move in closed orbits in the x-y plane. In the z-direction, we have a simple harmonic oscillator with frequency $\omega_{z}=\Omega \sqrt{ \frac{\zeta_{z}}{2} }$, such that the total effect of the ion trap is to keep a particle within the trap for at least some period of time. It is important to note that the trap does not keep the particle fixed in place, but rather constrains it move it a small region of space.
 
 In general, you shouldn't worry about the specific values of the constants here, as it possible to define them differently. The important characteristic of these equations is that there are known parameters that we can control in the lab to ensure that the trap works as desired.
+
+# Mass Spectrometry
+
+One piece of data that we might like to know about atoms is their mass-to-charge ratio. For example, some ions have various isotopes, and we would like to know the relative abundance of each one. Since each ion will have the same charge, but a different mass, we simply use Newton's second law to figure out which ions are which. 
+
+In particular, if the ions all start on the same trajectory, we can deflect them using some combination of electric and magnetic fields. The force due to these fields is given by:
+
+<div align="center">
+
+$\vec{F}=q\vec{E}+q\vec{v}\times \vec{B}=q(\vec{E}+\vec{v}\times \vec{B})$
+
+</div>
+
+And, since $\vec{F}=m\vec{a}$, we have:
+
+<div align="center">
+
+$m\vec{a}=q(\vec{E}+\vec{v}\times \vec{B})\implies \left( \frac{m}{q} \right)\vec{a}=\vec{E}+\vec{v}\times \vec{B}$
+
+</div>
+
+Thus, the acceleration of each charge is modulated by the mass-to-charge ratio $\frac{m}{q}$, so we can separate each isotope into distinct trajectories and then detect them. A basic setup would look like the following:
+
+<div align="center">
+<img width=600 alt="image" src="https://github.com/user-attachments/assets/3296fc1c-477b-4daf-92fe-1e9209868769" />
+</div>
+
+In general, one would perform some kind of ionization, and then accelerate the ions through a voltage. The ions then enter a magnetic field, where the lighter ions are deflected more than heavier ones. 
+
+> Sector Mass Spectrometers
+>
+> Mass spectrometers that use a combination of static electric and magnetic fields (as discussed above) are often referred to as sector mass spectrometers. Commonly, a combination of electric and magnetic fields are used. 
+>
+> One interesting setup is to have a region of perpendicular electric and magnetic fields, such that the forces from either field point in exactly opposite directions. In this case, it is possible to have net force of zero, such that $q\vec{E}+q\vec{v}\times \vec{B}=\vec{0}$. This condition requires that $v=\frac{E}{B}$, and we know that any ion that satisfies this condition will travel in a straight line. Thus, if we set up a filter that only allows the passage of ions traveling in a straight line, we can work backwards and figure out its mass (since we control all the parameters of the spectrometer).
+
+## Quadrupole Mass Analyzer
+
+Another important tool for sorting particles by mass is the quadrupole mass analyzer, which operates on the same principle as the quadrupole trap. With an oscillating quadrupole field, particular ions will have stable trajectories, and this fact can be used to select for ions of a specific mass.
+
+Unlike the quadrupole trap, the mass analyzer has no end caps, so the ions are free to move through it in the axial direction. As discussed in the [[(Linear) Paul Trap]] section, there is a particular region of stability governed by the parameters of the trap. Importantly, these trap parameters depend on mass, such that a similar geometry can be used to select for mass (with all of the other parameters controlled). Qualitatively, ions that are too heavy will not be given enough momentum to stabilize their trajectory, while ions that are too light will be given too much momentum and subsequently flung out of the trap. 
+
+In our case, we mainly use the mass analyzer to load ions into the trap, rather than for spectroscopy. The process of ionization produces multiple different isotopes and fragments, but we only want $\text{Sr}^{88+}$ and the desired analyte molecule to enter the trap. The quadrupole analyzer filters everything else out. 

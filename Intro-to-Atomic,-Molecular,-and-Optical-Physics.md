@@ -450,6 +450,42 @@ In general, one would perform some kind of ionization, and then accelerate the i
 
 Another important tool for sorting particles by mass is the quadrupole mass analyzer, which operates on the same principle as the quadrupole trap. With an oscillating quadrupole field, particular ions will have stable trajectories, and this fact can be used to select for ions of a specific mass.
 
-Unlike the quadrupole trap, the mass analyzer has no end caps, so the ions are free to move through it in the axial direction. As discussed in the [(Linear) Paul Trap](linear-paul-trap) section, there is a particular region of stability governed by the parameters of the trap. Importantly, these trap parameters depend on mass, such that a similar geometry can be used to select for mass (with all of the other parameters controlled). Qualitatively, ions that are too heavy will not be given enough momentum to stabilize their trajectory, while ions that are too light will be given too much momentum and subsequently flung out of the trap. 
+Unlike the quadrupole trap, the mass analyzer has no end caps, so the ions are free to move through it in the axial direction. As discussed in the [(Linear) Paul Trap](#linear-paul-trap) section, there is a particular region of stability governed by the parameters of the trap. Importantly, these trap parameters depend on mass, such that a similar geometry can be used to select for mass (with all of the other parameters controlled). Qualitatively, ions that are too heavy will not be given enough momentum to stabilize their trajectory, while ions that are too light will be given too much momentum and subsequently flung out of the trap. 
 
-In our case, we mainly use the mass analyzer to load ions into the trap, rather than for spectroscopy. The process of ionization produces multiple different isotopes and fragments, but we only want $\text{Sr}^{88+}$ and the desired analyte molecule to enter the trap. The quadrupole analyzer filters everything else out. 
+In our case, we mainly use the mass analyzer to load ions into the trap, rather than for spectroscopy. The process of ionization produces multiple different isotopes and fragments, but we only want $\text{Sr}^{88+}$ and the desired analyte molecule to enter the trap. The quadrupole analyzer filters everything else out.
+
+<div align="center">
+<img width=600 src="https://github.com/user-attachments/assets/cfa20cca-2213-4cae-a50e-bdd682701eaf" />
+</div>
+
+# Ionization
+
+In order to study ions, we first need to produce them. There are a variety of techniques that can be used to do so, with the most simple example (that you might see in a chemistry class, perhaps) being electron ionization. While our group doesn't actually use this technique, the basic principles are similar and therefore worthy of a brief explanation. 
+
+## Electron Ionization
+
+The process of electron ionization produces positively charged ions by sending a beam of high energy electrons at a target particle. If an electron gets close enough to the target particle, it can interact with the particle's electron cloud and transfer some of its kinetic energy to the cloud. Then, if enough energy is transferred, it is possible for one of the target's valence electrons to be ejected. After losing an electron, the target particle becomes a positively charged ion. A basic schematic of the process would look like the following:
+
+<div align="center">
+<img width=600 src="https://github.com/user-attachments/assets/3a3cb310-0341-4600-b4ae-bff78ea3d469" />
+</div>
+
+Target particles (analyte) are loaded into the ionization chamber, where high energy electrons are produced by heating up a metal wire filament. The chamber also has a magnetic field running through it, which causes the electrons to travel in helical path; in turn, this path increases the amount of time that the electrons spend in the chamber and therefore also the likelihood of colliding with an analyte molecule. Finally, a slightly positive electron trap collects the unused electrons on the opposite side of the trap.
+
+In the middle of the chamber, electrons interact with the analyte molecules and produce the desired ions. A repulsive electrode is used to push the ions out of the chamber for subsequent analysis. 
+
+## Loading the trap
+
+There are two types of ions that we need to produce for the trap: the analyte ion that we want to study, and the $\text{Sr}^{88+}$ ions, which are used to cool down and image the analyte ion. The Strontium ions are produced by shining a laser at a piece of solid Strontium, which ejects ions from the metal. While this is not exactly the photoelectric effect (which refers to the ejection of electrons in particular), the principle behind it is similar.  
+
+Meanwhile, the analyte molecules usually start as a liquid, which is then heated up and evaporated. Once in the gaseous phase, the molecules are put into contact with a heated filament that ionizes and fragments them. In either case (Strontium or molecule), we don't have to worry about the extra "junk" that is produced, as the mass filter will ensure that only the correct particles make it into the trap. 
+
+In order for the particles to be sent into the trap in the first place, they must have some kinetic energy. However, without any interference, they will fly right out of the trap, as their energy is greater than the top of the potential well. (Imagine a dip in the ground; in the absence of friction, if a ball starts at the top and rolls down, it will roll up and out of the dip due to conservation of energy). Thus, we need to slow the particles down somehow. We can do so by adding a buffer gas of neon in a separate region before the trap, which will collide with the particles being loaded and reduce their kinetic energy. The incoming particles are much heavier than the gas, so they lose energy without changing direction (kind of like air resistance on a car or other macroscopic object). Also, while some Ne will make it into the trap, it will get pumped out before measurements are taken.
+
+The trap itself is essentially inside a box within a box, with the innermost part cooled to 7K and under a vacuum of around $10^{-8}\text{ Torr}$. The trap must be cold and under vacuum to prevent large numbers of random molecules from colliding with the trapped ions and knocking them out of the trap.
+
+The specifics of the trap are described in great detail in [this paper](https://pubs.aip.org/aip/rsi/article/94/7/075105/2903543/A-cryogenic-ion-trap-for-single-molecule). Schematically, it looks like this:
+
+
+
+[back to top (DELETE LATER)](#start-here)

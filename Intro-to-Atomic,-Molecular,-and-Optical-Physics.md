@@ -486,6 +486,21 @@ The trap itself is essentially inside a box within a box, with the innermost par
 
 The specifics of the trap are described in great detail in [this paper](https://pubs.aip.org/aip/rsi/article/94/7/075105/2903543/A-cryogenic-ion-trap-for-single-molecule). Schematically, it looks like this:
 
+<div align="center">
+<img width=600 src="https://github.com/user-attachments/assets/80b89dd3-75f3-42ea-b1e4-817d9fdead99" />
+</div>
+
+# Infrared Spectroscopy
+
+While mass spectroscopy and related techniques are useful for measuring or filtering particles based on their mass, those techniques don't tell us anything about the structure of the particles themselves. To learn about the structure of the molecules, we can use a technique known as infrared (IR) spectroscopy. 
+
+IR spectroscopy relies on the fact that atoms inside molecules are coupled together, and often behave similarly to springs when excited. The various modes of vibration have characteristic resonant frequencies that fall within the IR range, and thus can be excited by IR radiation. Various functional groups, such as an $\text{OH}$ group, have distinct frequencies, so IR spectroscopy can be useful for determining the structure of a molecule. Typically, a wide range of radiation is sent through the molecule, and an absorption (or transmittance) spectrum is plotted. By analyzing the peaks (or troughs) of the spectrum, you can learn about the functional groups and structure within an atom. Below is an example spectrum:
+
+<div align="center">
+<img width=600 src="https://github.com/user-attachments/assets/8e519457-1608-4a99-8ace-aa9b38d35996" />
+</div>
+
+It is important to note that while the same principles apply to our experiment, we cannot directly perform infrared spectroscopy on a single molecule. Simply put, a single molecule does not produce anywhere near enough photons to detect. (It's not even close - you would need a macroscopic sample, on the order of $10^{16}$ or more molecules to detect anything). The techniques that can be used on a single molecule will be detailed in the next sections.
 
 
 [back to top (DELETE LATER)](#start-here)

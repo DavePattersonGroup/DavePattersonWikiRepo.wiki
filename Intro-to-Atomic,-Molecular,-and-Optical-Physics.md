@@ -502,5 +502,70 @@ IR spectroscopy relies on the fact that atoms inside molecules are coupled toget
 
 It is important to note that while the same principles apply to our experiment, we cannot directly perform infrared spectroscopy on a single molecule. Simply put, a single molecule does not produce anywhere near enough photons to detect. (It's not even close - you would need a macroscopic sample, on the order of $10^{16}$ or more molecules to detect anything). The techniques that can be used on a single molecule will be detailed in the next sections.
 
+# Action spectroscopy
 
-[back to top (DELETE LATER)](#start-here)
+Since we are unable to directly perform IR spectroscopy on a single molecule due to the lack of photons, we need to employ a different method for detecting vibrational transitions in a trapped molecule. Rather than measuring the photons from the vibrational transitions directly, we can use various techniques to indirectly indicate when a transition is excited (i.e. an "event" occurs). This is what we refer to as action spectroscopy. 
+
+There are some features that are common to the different methods of action spectroscopy. We always start by co-trapping at least one Strontium ion with the molecule we wish to study. The molecule is sympathetically cooled by the Strontium, which is itself cooled by the 422 and 1092 nm lasers described in the cooling section. Since the Strontium ion is emitting photons as it absorbs them, it will fluoresce; a fraction of these photons are captured, with 30% of the captured photons going to a charge-coupled device (CCD) camera and the other 70% going to a photomultiplier (PMT). Both of these devices are used to image the Strontium ion (and therefore molecule) in different ways. 
+
+> Photomultiplier Tube
+>
+> A PMT is a device that detects photons through the emission of electrons. In particular, an incoming photon will strike a photocathode, which then releases electrons via the photoelectric effect. These electrons then strike a series of dynodes, which are electrodes of subsequently increasing potential. Each collision with a dynode releases more electrons (via secondary emission), so the combined effect of the apparatus is to multiply the number of electrons greatly (often by a factor of $10^{6}-10^{8}$). At the end of the dynode chain is an anode, which receives enough electrons for an appreciable current to be formed. Thus, a current can be detected from a very small number of photons. 
+
+<div align="center">
+<img width=600 src="https://github.com/user-attachments/assets/c60f39c2-29f8-46c0-bb92-4669a12c426f" />
+
+*Schematic of a PMT*
+</div>
+
+Furthermore, the state and mass of the molecule under study are probed by what we call a "tickle". This technique relies on the fact that the Coulomb crystal in the trap has a particular secular (resonant) frequency that is determined by the mass of the crystal's constituent parts. (The crystal behaves like a coupled oscillator). To "tickle" the crystal, an alternating voltage is applied between the end caps of the quadrupole trap, which causes the crystal to vibrate when the frequency of the tickle matches the secular frequency of the crystal. Since the mass of the Strontium is known, the mass of the molecule in the trap can be determined from the secular frequency of the crystal. When looking at the view from the camera, you can see when the Crystal is being tickled at the secular frequency; the Strontium will appear to be blurred in a horizontal line due to its movement.
+
+> Coulomb Crystals
+>
+> A Coulomb crystal is a phase of matter that is formed within ion traps, where the repulsive force from the charged particles in the trap is balanced by the confining electric field of the trap. The particles in the crystal have a much greater spacing than a traditional crystal, but behave similarly to one, hence the name. The key idea is that if the trap is unperturbed, there will be one "object" (crystal) sitting inside.
+
+<div align="center">
+<img width=600 src="https://github.com/user-attachments/assets/15f4bd41-05d1-49e7-b634-0c6449101920" />
+
+*Examples of a Coulomb Crystal*
+</div>
+
+The other important part of the tickle is that the doppler effect comes into play when the Strontium starts moving. Since the doppler effect depends on velocity, the photons emitted from the Strontium will change frequency based on the phase of the oscillation that they are in (e.g. the frequency will be closest to 422 nm at the maximum amplitude of oscillation, since that is where velocity is minimum). If the crystal is intact, the pattern of fluorescence (which is measured by the PMT) should match the oscillating voltage (since the voltage drives the oscillation). To check this, there is a lock-in amplifier that measures the correlation between the voltage output and the fluorescence measured by the PMT; if the correlation drops below a certain threshold, the crystal must have been altered in some way (see the next few sections), and we know that an event has occurred. 
+
+### GIF SHOULD GO HERE
+
+Like with IR spectroscopy, vibrational excitations in the molecule are achieved with a mid-IR laser. By checking for the occurrence of an event, we can indirectly determine when the IR light is being absorbed by the molecule, and create a characteristic spectrum. Since we can observe the atom non-destructively for long periods of time, we can see rarer transitions and create precise spectra.
+
+## Tagging Spectroscopy
+
+The first version of the experiment used inert gas "tags" to measure the behavior of a Tropylium ($\text{Tr}^{+})$ molecule. A mixture of helium and nitrogen were pumped into the trapping region, which would eventually result in an $\text{N}_{2}$ molecule weakly adhering to (tagging) the $\text{Tr}^{+}$. The tickle was set to the secular frequency of the crystal containing the tagged molecule. Then, when the $\text{Tr}^{+}$ vibrated due to the IR laser, the tag would get kicked off, and the secular frequency of the crystal would be altered. As described above, this would cause the new crystal to stop vibrating, which would be detected by the lock-in amplifier. By sweeping through a range of frequencies, a vibrational spectrum of the $\text{Tr}^{+}$ molecule was obtained.
+
+While certainly a decent method for single-molecule analysis, this technique has a few problems. The first (albeit minor) problem is that the tag is perturbative, such that the spectrum of the tagged molecule is slightly shifted. The major problem is that the resolution of the spectrum is limited by the tags; the de-tagging process occurs on the order of picoseconds, so the measurement time (and therefore resolution) is limited. Due to this limitation, the rotational spectrum (which is contained within the vibrational spectrum) of the molecule cannot be obtained from tagging spectroscopy. A rotational spectrum is a very important result, as it can allow you to determine the moments of inertia of a molecule, and therefore its shape. The shape of an unknown molecule is a crucial piece of information in determining its identity, which led the group to move on to a more sophisticated technique known as Inelastic Recoil Spectroscopy (IRS). 
+
+The tagging experiment was an important stepping stone to the IRS experiment, and [this paper](https://www.nature.com/articles/s41586-023-06351-7) covers it in more detail.
+
+## Leak Out Spectroscopy (LOS)
+
+While not used in our lab, LOS is another important stepping stone to the method of IRS (and operates using similar principles). We again have ions in a Coulomb crystal within a quadrupole trap, but the potential of the trap is modified such that the barrier is slightly lower on one side. Like before, the molecule is vibrationally excited with an IR laser, but the crystal remains unchanged. Then, a buffer gas of nitrogen at around 40K is then pumped into the trap, and is able to collide with the molecule being studied. Most collisions will be elastic, in that only kinetic energy is transferred between the molecules, but this energy is not sufficient to knock the molecule out of the trap (due to the mass difference). However, some collisions will be inelastic, and will result in the transfer of vibrational energy to kinetic energy. After undergoing an inelastic collision, the molecule has enough energy to exit the trap, where it is then detected (and destroyed). The precision of this method is sufficient to resolve both the vibrational and rotational transitions, which can be used to create a ro-vibrational spectrum. The downside here is that this method is destructive, as the ions must be destroyed to be imaged by the detector. However, this experiment is still very important, and you can read it more about it in [this paper](https://arxiv.org/pdf/2209.13660).
+
+<div align="center">
+<img width=500 src="https://github.com/user-attachments/assets/906ceae6-06b8-4d92-8a6b-e1fbc895d412" />
+</div>
+
+## Inelastic Recoil Spectroscopy (IRS)
+
+The success of LOS leads us to IRS - we want to obtain the ro-vibrational spectrum of a molecule without destroying it. There actually two methods that can be used to do so; one uses a double-well configuration, while the other uses a single well.
+
+The double well configuration is exactly what it sounds like; instead of having a potential barrier that is slightly lower on one side, we instead split the well into two halves with a lower barrier in the middle. This split is achieved with an additional electrode in the middle of the trap. On one side of the well, the molecular ion under study is loaded together with one or two strontium atoms. Similarly to previous experiments, the strontium performs sympathetic cooling on the molecule, and also allows us to visually image it. The other well in the trap is loaded with a single strontium ion. We use a buffer gas of helium at 10K, and the inelastic collisions of the He with a vibrationally excited molecular ion provide enough energy for the ion to be pushed to the other side of the trap. The amount of time taken for the molecule to flip sides is used to estimate a rate of flipping, which can then be used to plot a spectrum. This process is described in more detail in [this paper](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.108.062819). Note that this configuration was set aside in favor of the single well configuration, as the single well turned out to be more straightforward and to have a faster data acquisition cycle.
+
+<div align="center">
+<img width=500 src="https://github.com/user-attachments/assets/aba415db-ee12-40ed-80e9-cdeeea985aa6" />
+</div>
+
+Here is an actual picture of atoms/molecules in the double well trap:
+
+<div align="center">
+<img width=600 src="https://github.com/user-attachments/assets/90f803bb-0fbb-457b-a536-6d65d1851f19" />
+</div>
+
+The single well configuration is very similar to that of tagging spectroscopy, just without the tags. Instead of a vibrationally excited ion kicking off a tag, inelastic collisions with the 10K helium buffer gas knock the vibrationally excited ion out of the Coulomb crystal (but not the trap). When the molecule leaves the crystal, its secular frequency changes, and the loss of correlation between the tickle and fluorescence is once again recorded by the lock-in amplifier. While the molecular ion will naturally undergo spontaneous emission and return to the Coulomb crystal, collisions with the buffer gas serve to accelerate the process by kinetically cooling the molecule. It is important to note that the molecular ion is at a temperature in the ~ mK range while inside the crystal, but at a much higher ~1000K when outside the crystal. Thus, it is possible for the buffer gas to both knock the molecule out of the crystal and cool it down (back into the crystal), despite the similar nature of both collisions. The amount of time taken for the molecule to recoil can then be used to plot the characteristic ro-vibrational spectrum, hence the name IRS. While the single well setup is also described in the previously mentioned paper, it is the sole focus of this [more recent paper](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.153002). In this paper, the ro-vibrational spectrum of the molecule is resolved for the first time, so the information is more recent and more relevant to current experiments.
